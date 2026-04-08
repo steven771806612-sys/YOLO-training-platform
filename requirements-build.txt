@@ -1,0 +1,11 @@
+# 构建工具依赖
+# 用于打包为 Windows 可执行文件
+
+# PyInstaller - 打包为 .exe
+pyinstaller==6.3.0
+
+# 辅助工具
+pyinstaller-hooks-contrib==2024.0
+
+# 注意: Inno Setup 需要单独安装（Windows 系统）
+# 下载地址: https://jrsoftware.org/isdl.php

@@ -97,12 +97,37 @@ YOLOTrainingPlatform/
 
 ## 快速开始
 
-### 1. 环境要求
+### 方式 1: 使用 Windows 安装程序（推荐）
+
+**适用于**: Windows 10/11 用户，无需安装 Python
+
+1. **下载安装程序**
+   - `YOLOPlatform_Setup_1.0.0.exe`
+
+2. **运行安装**
+   - 双击安装程序
+   - 按照向导完成安装
+   - 默认安装到 `C:\Program Files\YOLO Training Platform\`
+
+3. **启动应用**
+   - 从开始菜单启动
+   - 或双击桌面快捷方式
+
+4. **首次使用**
+   - 点击"新建项目"创建第一个项目
+   - 输入项目名称和描述
+   - 系统会自动创建项目目录结构
+
+### 方式 2: 从源码运行（开发者）
+
+**适用于**: 需要修改代码或在 Linux/Mac 上运行
+
+#### 环境要求
 - Python 3.8+
-- Linux 系统（或 WSL）
+- Linux 系统（或 WSL）/ macOS
 - 显示服务器（用于 GUI）
 
-### 2. 安装依赖
+#### 安装依赖
 
 ```bash
 cd /home/user/YOLOTrainingPlatform
@@ -111,16 +136,17 @@ cd /home/user/YOLOTrainingPlatform
 python3 -m venv venv
 
 # 激活虚拟环境
-source venv/bin/activate
+source venv/bin/activate  # Linux/Mac
+# 或 venv\Scripts\activate  # Windows
 
 # 安装依赖
 pip install -r requirements.txt
 ```
 
-### 3. 运行应用
+#### 运行应用
 
 ```bash
-# 方式 1: 使用启动脚本
+# 方式 1: 使用启动脚本（Linux/Mac）
 ./run.sh
 
 # 方式 2: 直接运行
@@ -128,12 +154,27 @@ source venv/bin/activate
 python3 src/main.py
 ```
 
-### 4. 首次使用
+### 方式 3: 构建 Windows 可执行文件
 
-1. 启动应用后会自动初始化数据库
-2. 点击"新建项目"创建第一个项目
-3. 输入项目名称和描述
-4. 系统会自动创建项目目录结构
+**适用于**: 需要分发给其他用户
+
+详细说明请查看 [BUILD_GUIDE.md](BUILD_GUIDE.md)
+
+#### 快速构建
+
+```bash
+# 一键构建（包含可执行文件和安装程序）
+python build_all.py
+
+# 或分步构建
+python build_exe.py          # 构建可执行文件
+python build_installer.py    # 构建安装程序（需要 Inno Setup）
+```
+
+#### 构建产物
+
+- **可执行文件**: `dist/YOLOPlatform/YOLOPlatform.exe`
+- **安装程序**: `installer_output/YOLOPlatform_Setup_1.0.0.exe`
 
 ## 数据模型
 
