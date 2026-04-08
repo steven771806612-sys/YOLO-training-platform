@@ -1,0 +1,53 @@
+# YOLO 训练平台全局配置
+
+app:
+  name: "YOLO Training Platform"
+  version: "1.0.0"
+  author: "hanson"
+  organization: "DJI"
+
+workspace:
+  root: "./workspace"
+  projects: "./workspace/projects"
+  models: "./workspace/models"
+  logs: "./workspace/logs"
+  temp: "./workspace/temp"
+  reports: "./reports"
+
+database:
+  path: "./workspace/db/platform.db"
+  backup_enabled: true
+  backup_interval: 86400  # 24小时
+
+yolo:
+  supported_models:
+    - yolov8n
+    - yolov8s
+    - yolov8m
+    - yolov8l
+  max_categories: 10
+  default_img_size: 640
+  default_batch_size: 16
+  default_epochs: 100
+
+training:
+  default_split_ratio: [0.7, 0.2, 0.1]  # train/val/test
+  default_device: "0"  # GPU 0
+  log_sync_interval: 5  # 秒
+
+validation:
+  default_conf_threshold: 0.25
+  default_iou_threshold: 0.5
+  video_extract_fps: 30
+  continuous_error_threshold: 10  # 连续多少帧算错误段
+
+ssh:
+  default_port: 22
+  connect_timeout: 10
+  command_timeout: 30
+  keepalive_interval: 30
+
+ui:
+  theme: "light"
+  language: "zh_CN"
+  window_size: [1400, 900]

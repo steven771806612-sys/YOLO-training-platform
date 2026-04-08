@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Workspace (user data)
+workspace/projects/*/
+workspace/models/trained/*/
+workspace/temp/*/
+reports/*/
+
+# Keep structure
+!workspace/projects/.gitkeep
+!workspace/models/pretrained/.gitkeep
+!workspace/models/trained/.gitkeep
+!workspace/temp/.gitkeep
+!reports/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backup
+*.backup
+*.bak
+*.tar.gz
+*.zip
+
+# Config with sensitive data
+config/nodes.json
+.env

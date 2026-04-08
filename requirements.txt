@@ -1,0 +1,32 @@
+# UI Framework
+PySide6==6.6.1
+PySide6-Addons==6.6.1
+PySide6-Essentials==6.6.1
+
+# SSH/SFTP
+paramiko==3.4.0
+
+# YOLO and CV
+ultralytics==8.1.0
+opencv-python==4.9.0.80
+Pillow==10.2.0
+
+# Data Processing
+numpy==1.26.3
+pandas==2.2.0
+PyYAML==6.0.1
+
+# Visualization
+matplotlib==3.8.2
+seaborn==0.13.1
+
+# Database
+sqlalchemy==2.0.25
+
+# Utils
+python-dotenv==1.0.1
+tqdm==4.66.1
+requests==2.31.0
+
+# Image Processing
+imagehash==4.3.1
