@@ -1,5 +1,7 @@
 # YOLO 训练与验证平台
 
+**中文** | [English](README_EN.md)
+
 ## 项目概述
 
 基于 DJI AI on-boarding 标准化工程思路开发的 YOLO 目标检测算法训练与验证平台。
@@ -285,5 +287,47 @@ pip install -r requirements.txt
 
 ---
 
-**最后更新**: 2026-04-08
+**最后更新**: 2026-04-09  
 **版本**: v1.0.0 MVP
+
+## GitHub 仓库
+
+**仓库地址**: https://github.com/steven771806612-sys/YOLO-training-platform  
+**版本标签**: v1.0.0  
+**克隆命令**:
+```bash
+git clone https://github.com/steven771806612-sys/YOLO-training-platform.git
+```
+
+## 联系方式
+
+**开发者**: hanson  
+**组织**: DJI  
+**邮箱**: hanson@dji.com  
+**项目状态**: 🟢 Active Development
+
+## 统计数据
+
+```
+分支:          main
+提交数:        11
+标签:          v1.0.0
+Python 文件:   35 个
+代码行数:      2,206 行
+文档文件:      12 份
+测试覆盖率:    74%
+```
+
+## 相关文档
+
+- [快速启动指南](QUICKSTART.md)
+- [构建指南](BUILD_GUIDE.md)
+- [开发状态](DEVELOPMENT_STATUS.md)
+- [项目总结](PROJECT_SUMMARY.md)
+- [进度看板](PROGRESS_DASHBOARD.md)
+- [环境兼容性说明](环境兼容性说明.md)
+- [部署指南](DEPLOYMENT_PACKAGE_README.md)
+
+---
+
+**感谢使用 YOLO 训练与验证平台！**
